@@ -1,0 +1,9 @@
+﻿Variable,Description,Type,Unit_or_categories,Missing_values_percent,Role
+species,Penguin species,Categorical — nominal,Adelie / Chinstrap / Gentoo,0.0,Main grouping variable
+island,Island where the penguin was observed,Categorical — nominal,Biscoe / Dream / Torgersen,0.0,Context variable
+bill_length_mm,Bill length,Numerical — continuous,mm,0.6,Morphological measurement
+bill_depth_mm,Bill depth,Numerical — continuous,mm,0.6,Morphological measurement
+flipper_length_mm,Flipper length,Numerical — continuous,mm,0.6,Main research variable
+body_mass_g,Body mass,Numerical — continuous,g,0.6,Main research variable
+sex,Penguin sex,Categorical — nominal,female / male / missing,3.2,Context variable
+year,Observation year,Numerical — discrete,2007–2009,0.0,Time variable
