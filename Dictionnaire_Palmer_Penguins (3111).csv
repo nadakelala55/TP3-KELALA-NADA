@@ -1,9 +1,0 @@
-﻿Variable,Description,Type,Unité / modalités,Valeurs manquantes (%),Utilité
-species,Espèce du manchot,Catégoriel nominal,Adelie / Chinstrap / Gentoo,0.0,Utile
-island,Île d’observation,Catégoriel nominal,Biscoe / Dream / Torgersen,0.0,À surveiller
-bill_length_mm,Longueur du bec,Numérique continu,mm,0.6,Utile
-bill_depth_mm,Profondeur du bec,Numérique continu,mm,0.6,Utile
-flipper_length_mm,Longueur des nageoires,Numérique continu,mm,0.6,Utile
-body_mass_g,Masse corporelle,Numérique continu,g,0.6,Utile
-sex,Sexe,Catégoriel nominal,female / male / manquant,3.2,À surveiller
-year,Année d’observation,Numérique discret,2007–2009,0.0,À surveiller
